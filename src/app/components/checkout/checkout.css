@@ -1,0 +1,96 @@
+:host {
+	--text: #1f2937;
+	--muted: #6b7280;
+	--surface: #ffffff;
+	--border: #e5e7eb;
+	--accent: #0b7285;
+
+	display: block;
+	min-height: 100dvh;
+	padding: 1.5rem;
+	color: var(--text);
+	background: #f8fafc;
+	box-sizing: border-box;
+	font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+.checkout-page {
+	max-width: 1040px;
+	margin: 0 auto;
+}
+
+h1 {
+	margin: 0;
+	font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+	line-height: 1.15;
+}
+
+.layout {
+	margin-top: 1.2rem;
+	display: grid;
+	grid-template-columns: 1.8fr 1fr;
+	gap: 1rem;
+	align-items: start;
+}
+
+.summary-panel {
+	padding: 1.2rem;
+	border-radius: 8px;
+	border: 1px solid var(--border);
+	background: var(--surface);
+	box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.summary-panel h2 {
+	margin: 0;
+	font-size: 1.1rem;
+}
+
+.status-label {
+	margin: 1rem 0 0.25rem;
+	font: 700 0.78rem/1.2 'IBM Plex Sans', 'Segoe UI', sans-serif;
+	color: var(--muted);
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+}
+
+.status-text {
+	margin: 0;
+	padding: 0.75rem;
+	border-radius: 10px;
+	background: #f9fafb;
+	border: 1px solid var(--border);
+	font: 600 0.95rem/1.45 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+.total-row {
+	margin-top: 1rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--border);
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.8rem;
+}
+
+.total-row span {
+	color: var(--muted);
+	font: 600 1rem/1.2 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+.total-row strong {
+	font-size: clamp(1.3rem, 2.1vw, 1.8rem);
+	color: var(--accent);
+}
+
+@media (max-width: 900px) {
+	.layout {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 560px) {
+	:host {
+		padding: 1rem 0.75rem;
+	}
+}

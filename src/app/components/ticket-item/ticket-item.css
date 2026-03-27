@@ -1,0 +1,129 @@
+:host {
+	display: block;
+}
+
+.ticket-card {
+	display: grid;
+	gap: 1rem;
+	padding: clamp(1rem, 2vw, 1.35rem);
+	border-radius: 8px;
+	border: 1px solid rgba(19, 31, 56, 0.11);
+	background:
+		linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.76)),
+		radial-gradient(circle at 12% 12%, rgba(242, 127, 61, 0.15), transparent 42%);
+	box-shadow: 0 18px 34px rgba(20, 30, 58, 0.12);
+}
+
+.ticket-header {
+	display: grid;
+	gap: 0.45rem;
+}
+
+h2 {
+	margin: 0;
+	font-size: clamp(1.25rem, 2.7vw, 1.7rem);
+	line-height: 1.15;
+}
+
+.price {
+	margin: 0;
+	color: #4f5560;
+	font: 500 0.98rem/1.4 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+.quantity-box {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 0.9rem;
+	border-radius: 16px;
+	border: 1px solid rgba(19, 31, 56, 0.09);
+	background: rgba(255, 255, 255, 0.84);
+}
+
+.quantity-box p {
+	margin: 0;
+	color: #4f5560;
+	font: 600 0.95rem/1.2 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+.quantity-control {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+
+.quantity-control span {
+	min-width: 2ch;
+	text-align: center;
+	font: 700 1.1rem/1 'Sora', 'Segoe UI', sans-serif;
+}
+
+.quantity-control button {
+	width: 2.2rem;
+	height: 2.2rem;
+	border: 0;
+	border-radius: 10px;
+	background: #0f7d86;
+	color: #fff;
+	font: 700 1.2rem/1 'Sora', 'Segoe UI', sans-serif;
+	cursor: pointer;
+	transition: transform 120ms ease, background 120ms ease;
+}
+
+.quantity-control button:hover {
+	background: #0d5f67;
+	transform: translateY(-1px);
+}
+
+.quantity-control button:focus-visible,
+.cancel-button:focus-visible,
+input:focus-visible {
+	outline: 3px solid rgba(15, 125, 134, 0.35);
+	outline-offset: 2px;
+}
+
+.coupon-field {
+	display: grid;
+	gap: 0.45rem;
+}
+
+label {
+	font: 600 0.9rem/1.2 'IBM Plex Sans', 'Segoe UI', sans-serif;
+	color: #4f5560;
+}
+
+input {
+	width: 100%;
+	box-sizing: border-box;
+	border: 1px solid rgba(19, 31, 56, 0.2);
+	border-radius: 12px;
+	background: rgba(255, 255, 255, 0.94);
+	padding: 0.72rem 0.78rem;
+	font: 500 0.95rem/1.2 'IBM Plex Sans', 'Segoe UI', sans-serif;
+}
+
+.cancel-button {
+	border: 0;
+	border-radius: 12px;
+	padding: 0.78rem 1rem;
+	background: linear-gradient(120deg, #cc5f2d, #f27f3d);
+	color: #fff;
+	font: 700 0.95rem/1.2 'IBM Plex Sans', 'Segoe UI', sans-serif;
+	letter-spacing: 0.01em;
+	cursor: pointer;
+	transition: transform 120ms ease, filter 120ms ease;
+}
+
+.cancel-button:hover {
+	transform: translateY(-1px);
+	filter: brightness(1.04);
+}
+
+@media (max-width: 560px) {
+	.quantity-box {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}

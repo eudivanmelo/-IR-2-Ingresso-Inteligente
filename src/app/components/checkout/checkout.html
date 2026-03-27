@@ -1,0 +1,23 @@
+<section class="checkout-page">
+  <header class="hero">
+    <h1>Atividade 2 - O Ingresso Inteligente</h1>
+  </header>
+
+  <div class="layout">
+    <app-ticket-item class="ticket-slot" [eventName]="'Ingresso 1'" [(quantity)]="quantity"
+      (cancellationRequested)="handleCancellationRequest()" />
+
+
+    <aside class="summary-panel" aria-live="polite">
+      <h2>Resumo da compra</h2>
+
+      <p class="status-label">Status</p>
+      <p class="status-text">{{ statusMessage() }}</p>
+
+      <div class="total-row">
+        <span>Total</span>
+        <strong>R$ {{ quantity() * 150 }}</strong>
+      </div>
+    </aside>
+  </div>
+</section>

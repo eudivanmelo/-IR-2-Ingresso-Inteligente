@@ -1,0 +1,41 @@
+<article class="ticket-card">
+	<div class="ticket-header">
+		<h2>{{ eventName() }}</h2>
+		<p class="price">R$ 150</p>
+	</div>
+
+	<div class="quantity-box">
+		<p>Quantidade</p>
+		<div class="quantity-control">
+			<button
+				type="button"
+				aria-label="Diminuir quantidade"
+				(click)="decreaseQuantity()"
+			>
+				-
+			</button>
+			<span>{{ quantity() }}</span>
+			<button
+				type="button"
+				aria-label="Aumentar quantidade"
+				(click)="increaseQuantity()"
+			>
+				+
+			</button>
+		</div>
+	</div>
+
+	<div class="coupon-field">
+		<label for="coupon">Cupom de desconto</label>
+		<input
+			id="coupon"
+			type="text"
+			placeholder="Digite e pressione Enter"
+			(keyup.enter)="searchCoupon($event)"
+		/>
+	</div>
+
+	<button class="cancel-button" type="button" (click)="requestCancellation()">
+		Solicitar Cancelamento
+	</button>
+</article>
